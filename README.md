@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 🤖 Sobre mim:
 Sou profissional de Tecnologia da Informação, com foco em **desenvolvimento, Python, Inteligência Artificial 🤖, Machine Learning 🧠, automação ⚙️ e dados 📊**.<br><br>Gosto de transformar problemas em soluções práticas, explorar **IA Generativa, APIs, automação de processos e novas tecnologias**, desenvolvendo projetos eficientes e com impacto real. 🚀<br>
 
 
